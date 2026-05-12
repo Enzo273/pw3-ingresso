@@ -35,7 +35,7 @@ public class Filme {
     private ClassificacaoIndicativaEnum classificacao;
 
     @Enumerated(EnumType.STRING)
-    @Column(name = "CHK_EM_CARTAZ", length = 1)
+    @Column(name = "CHK_EM_CARTAZ")
     private SimNaoEnum emCartaz;
 
     @Column(name = "NR_ANO")
