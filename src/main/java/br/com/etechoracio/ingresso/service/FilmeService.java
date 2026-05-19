@@ -17,6 +17,8 @@ public class FilmeService {
 
     @Autowired
     private FilmeRepository filmeRepository;
+
+    @Autowired
     private FilmeMapper filmeMapper;
 
 
@@ -26,7 +28,8 @@ public class FilmeService {
         return filmeMapper.toResponseDTOList(filmes);
     }
 
-    public List<Filme> buscarFilmesEmCartaz(SimNaoEnum emCartaz){
-        return filmeRepository.findEmCartaz(SimNaoEnum.S);
+    public List<FilmeResponseDTO> findEmCartaz() {
+        var filmes = filmeRepository.findByEmCartaz(SimNaoEnum.S);
+        return filmeMapper.toResponseDTOList(filmes);
     }
 }

@@ -9,5 +9,5 @@ import java.util.List;
 
 public interface FilmeRepository extends JpaRepository<Filme, Long> {
 
-    List<Filme> findEmCartaz(SimNaoEnum emCartaz);
+    List<Filme> findByEmCartaz(SimNaoEnum emCartaz);
 }
